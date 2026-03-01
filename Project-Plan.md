@@ -1,39 +1,52 @@
-# Nounce (Nounce.pro): English Pronunciation Assessment Platform
+# Project Plan & Roadmap
 
-Welcome to the **Nounce** project wiki! This repository hosts the development and research for a senior project at Boğaziçi University.
+This page outlines the timeline, milestones, and strategic direction of the **Nounce** project.
 
-## Project Overview
+## Project Timeline (Spring 2026)
+- **Start Date**: February 9, 2026
+- **Midterm Report**: March 30, 2026
+- **Final Presentation**: June 11, 2026
 
-**Nounce** is an advanced, web-based English pronunciation assessment tool that helps language learners improve their pronunciation through automated speech analysis and personalized feedback. The system enables users to record speech, receive detailed pronunciation assessments at the phonetic level, and gain insights into English phonology.
+## Project Roadmap
 
-### Mission
-Our mission is to provide phonetic-level English pronunciation assessment specifically optimized for Turkish-native English speakers. We combine modern signal processing with state-of-the-art machine learning models like **POWSM** to deliver accurate, actionable feedback.
+```mermaid
+gantt
+    title Nounce Development Roadmap (Spring 2026)
+    dateFormat  YYYY-MM-DD
+    section Research & Setup
+    Introduction & Repo Walkthrough :done, w1, 2026-02-09, 2026-02-15
+    Local Env Setup (Docker/RunPod) :done, w1_setup, 2026-02-09, 2026-02-15
+    ML Architecture Investigation :done, w2, 2026-02-16, 2026-02-22
+    Initial Script Runnings :done, w2_script, 2026-02-16, 2026-02-22
+    CORPTES Dataset Meeting :done, w3, 2026-02-23, 2026-03-01
+    Data Preprocessing & Evaluation :done, w3_data, 2026-02-23, 2026-03-01
+    
+    section Comparative Analysis
+    POWSM vs POWSM-CTC Comparison :active, w4_ml, 2026-03-02, 2026-03-15
+    CORPTES Integration & Validation :w5_data, 2026-03-16, 2026-03-30
+    Midterm Report :milestone, mid_rep, 2026-03-30, 2d
+    
+    section Implementation
+    Spectrogram & Pitch Prototype :w6_ui, 2026-03-31, 2026-04-15
+    Alignment Issue Fixes :w7_align, 2026-04-16, 2026-04-30
+    Praat-like Interface Implementation :w8_int, 2026-05-01, 2026-05-15
+    
+    section Finalization
+    UI/UX Polish :w9_ui, 2026-05-16, 2026-05-31
+    Final Report & Poster Prep :w10_fin, 2026-06-01, 2026-06-11
+    Final Poster Presentation :milestone, final_rep, 2026-06-11, 1d
+```
 
-## Core Features
-- **Speech Recording**: Capture and process user speech recordings through a web interface.
-- **Phonetic Analysis**: Analyze pronunciation accuracy at the phonetic level using machine learning models.
-- **Target Comparison**: Compare actual pronunciation against target acoustic patterns.
-- **Educational Feedback**: Provide detailed guidance on English phonology and pronunciation errors.
+## Major Milestones
 
-## Project Architecture
-The project is organized as a monorepo:
-- **`app/`**: Full-Stack Web Application (TanStack Start, React, Tailwind CSS, Clerk, Neon DB).
-- **`mod/`**: Backend ML Services (Python, RunPod Serverless).
-- **`sig/exp/`**: Signal Processing & Research (Jupyter notebooks for research on POWSM, MFA, G2P).
-- **`doc/`**: Documentation, reports, and learning materials.
+### 1. Midterm Focus (March 30, 2026)
+The primary goal for the midterm is to complete the comparative analysis between **POWSM** and **POWSM-CTC** models. We also aim to successfully validate and integrate the **CORPTES** dataset from Eskişehir Technical University to improve our Turkish-native speaker assessment capabilities.
 
-## The Team
+### 2. Implementation Phase (April - May 2026)
+Post-midterm, we will focus on building more advanced interfaces for phonetic analysis. This includes:
+- **Praat-like Visualizations**: Spectrograms and pitch contours.
+- **Exakt-like Tools**: Fine-grained phonetic alignment and manual review interfaces.
+- **Alignment Fixes**: Improving the forced alignment (MFA) to ensure accurate phoneme-to-audio synchronization.
 
-**Students**:
-- **Ümit Can Evleksiz** (umit.evleksiz@std.bogazici.edu.tr)
-- **Ömer Faruk Bayram** (omer.bayram@std.bogazici.edu.tr)
-
-**Advisors**:
-- **Prof. Lale Akarun**
-- **Prof. Murat Saraçlar**
-
-**Institution**: Boğaziçi University, Department of Computer Engineering
-
----
-
-*This is a senior capstone project for the Spring 2026 semester.*
+### 3. Final Goal (June 11, 2026)
+A production-ready full-stack application providing phonetic assessment for Turkish-native English speakers, presented in a final poster session at Boğaziçi University.
